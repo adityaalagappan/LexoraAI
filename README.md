@@ -206,5 +206,5 @@ This project is licensed under the [MIT License](LICENSE).
 ---
 
 <div align="center">
-  Built as a group Project by Aditya Alagappan, Gokul Sivasubramaniam and Harshan RP</a>
+  Built as a group Project by Aditya VA, Gokul Sivasubramaniam and Harshan RP</a>
 </div>
